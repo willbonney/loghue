@@ -10,15 +10,13 @@ Pipeline Explorer renders each log line as its own row, with a line number and a
 
 Highlighting stays in the browser. Log text is not sent anywhere.
 
-## Install
-
-The extension folder is this repository. It loads unpacked. There is no build step.
+## Testing
 
 Chrome or Edge:
 
 1. Open `chrome://extensions`.
 2. Turn on Developer mode.
-3. Choose Load unpacked and select this directory.
+3. Choose Load unpacked and select root directory.
 
 Firefox:
 
